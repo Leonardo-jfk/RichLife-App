@@ -1,17 +1,4 @@
-// import { Ionicons } from "@expo/vector-icons";
-// import React, { useState } from "react";
-// import {
-//   ScrollView,
-//   StyleSheet,
-//   Text,
-//   TouchableOpacity,
-//   View,
-// } from "react-native";
-// import BackgroundImage from "../../src/components/BackgroundImage";
-// import IslandCard from "../../src/components/IslandCard";
-// import { COLORS } from "../../src/constants/colors";
-// import { useTheme } from "../../src/context/ThemeContext";
-//
+
 // // Nouvelles citations enrichies avec des icônes valides
 // const QUOTES = [
 //   {
