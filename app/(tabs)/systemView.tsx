@@ -37,6 +37,45 @@ export default function SystemView() {
   const { currency, setCurrency, getCurrencyInfo } = useCurrency();
   const { language, setLanguage, t } = useLanguage();
   const { user, signOut, deleteAccount } = useAuth();
+  const handleSignOut = () => {
+    Alert.alert("Cerrar sesión", "¿Seguro que deseas cerrar sesión?", [
+      { text: t.common.cancel, style: "cancel" },
+      {
+        text: "Cerrar sesión",
+        onPress: async () => {
+          try {
+            await signOut();
+            router.replace("/login");
+          } catch (error) {
+            Alert.alert(t.common.error, "No se pudo cerrar sesión.");
+          }
+        },
+      },
+    ]);
+  };
+
+  const handleDeleteAccount = () => {
+    Alert.alert(
+      "Eliminar cuenta",
+      "Esta acción es permanente y eliminará todos tus datos. ¿Continuar?",
+      [
+        { text: t.common.cancel, style: "cancel" },
+        {
+          text: t.common.delete,
+          style: "destructive",
+          onPress: async () => {
+            try {
+              await deleteAccount();
+              router.replace("/login");
+            } catch (error) {
+              Alert.alert(t.common.error, "No se pudo eliminar la cuenta.");
+            }
+          },
+        },
+      ],
+    );
+  };
+  
   const router = useRouter();
 
   const [biometric, setBiometric] = useState(false);
