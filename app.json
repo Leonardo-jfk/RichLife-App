@@ -1,15 +1,77 @@
+// {
+//   "expo": {
+//     "name": "my-app",
+//     "slug": "my-app",
+//     "version": "1.0.0",
+//     "orientation": "portrait",
+//     "icon": "./assets/images/icon.png",
+//     "scheme": "myapp",
+//     "userInterfaceStyle": "automatic",
+//     "ios": {
+//       "supportsTablet": true,
+//       "bundleIdentifier": "com.leonardojfk.myapp"
+//     },
+//     "android": {
+//       "adaptiveIcon": {
+//         "backgroundColor": "#E6F4FE",
+//         "foregroundImage": "./assets/images/android-icon-foreground.png",
+//         "backgroundImage": "./assets/images/android-icon-background.png",
+//         "monochromeImage": "./assets/images/android-icon-monochrome.png"
+//       },
+//       "predictiveBackGestureEnabled": false,
+//       "package": "com.leonardojfk.myapp"
+//     },
+//     "web": {
+//       "output": "static",
+//       "favicon": "./assets/images/favicon.png"
+//     },
+//     "plugins": [
+//       "expo-router",
+//       [
+//         "expo-splash-screen",
+//         {
+//           "image": "./assets/images/splash-icon.png",
+//           "imageWidth": 200,
+//           "resizeMode": "contain",
+//           "backgroundColor": "#ffffff",
+//           "dark": {
+//             "backgroundColor": "#000000"
+//           }
+//         }
+//       ],
+//       "expo-font",
+//       "@react-native-community/datetimepicker",
+//       "expo-secure-store",
+//       "expo-image",
+//       "expo-status-bar",
+//       "expo-web-browser"
+//     ],
+//     "experiments": {
+//       "typedRoutes": true,
+//       "reactCompiler": true
+//     },
+//     "extra": {
+//       "router": {},
+//       "eas": {
+//         "projectId": "f70c8c0b-a95b-4b88-94c1-1fb3e0b5e9d8"
+//       }
+//     },
+//     "owner": "leonardo-jfk"
+//   }
+// }
+
 {
   "expo": {
-    "name": "my-app",
-    "slug": "my-app",
+    "name": "RichLife",
+    "slug": "richlife",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "myapp",
+    "scheme": "richlife",
     "userInterfaceStyle": "automatic",
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.leonardojfk.myapp"
+      "bundleIdentifier": "com.leonardojfk.richlife"
     },
     "android": {
       "adaptiveIcon": {
@@ -19,7 +81,8 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false,
-      "package": "com.leonardojfk.myapp"
+      "softwareKeyboardLayoutMode": "resize",
+      "package": "com.leonardojfk.richlife"
     },
     "web": {
       "output": "static",

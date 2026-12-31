@@ -55,17 +55,28 @@ export default function LoginScreen() {
     }
   };
 
-  const handleGoogle = async () => {
+  // const handleGoogle = async () => {
+  //   setGoogleLoading(true);
+  //   const { error } = await signInWithGoogle();
+  //   setGoogleLoading(false);
+  //   if (error) {
+  //     Alert.alert(t.common.error, error.message || "Error al iniciar con Google");
+  //     return;
+  //   }
+  //   router.replace("/(tabs)");
+  // };
+
+    const handleGoogle = async () => {
     setGoogleLoading(true);
-    const { error } = await signInWithGoogle();
+    const { error, cancelled } = await signInWithGoogle();
     setGoogleLoading(false);
+    if (cancelled) return;
     if (error) {
       Alert.alert(t.common.error, error.message || "Error al iniciar con Google");
       return;
     }
     router.replace("/(tabs)");
   };
-
   return (
     <KeyboardAvoidingView
       style={[styles.root, { backgroundColor: colors.background }]}
