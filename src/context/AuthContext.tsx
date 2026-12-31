@@ -21,8 +21,10 @@ interface AuthContextType {
 const AuthContext = createContext<AuthContextType>({} as AuthContextType);
 
 export function AuthProvider({ children }: { children: React.ReactNode }) {
-  const [session, setSession] = useState<Session null |>(null);
-  const [user, setUser] = useState<User null |>(null);
+  // const [session, setSession] = useState<Session null |>(null);
+  // const [user, setUser] = useState<User null |>(null);
+  const [session, setSession] = useState<Session | null>(null);
+  const [user, setUser] = useState<User | null>(null);
   const [isLoading, setIsLoading] = useState(true);
 
   useEffect(() => {
@@ -136,12 +138,22 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     }
   };
 
-  return (
-    <AuthContext.Provider deleteAccount, isLoading, session, signIn, signInWithGoogle, signOut, signUp, user, value="{{" }}>
+return (
+    <AuthContext.Provider
+      value={{
+        session,
+        user,
+        isLoading,
+        signUp,
+        signIn,
+        signInWithGoogle,
+        signOut,
+        deleteAccount,
+      }}
+    >
       {children}
     </AuthContext.Provider>
   );
 }
 
 export const useAuth = () => useContext(AuthContext);
-// jj
